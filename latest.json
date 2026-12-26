@@ -1,6 +1,6 @@
 {
-  "version": "0.11.1-rust.1",
-  "notes": "First preview of the Rust version.",
-  "zip": "ExBox-Rust-0.11.1-rust.1-portable.zip",
-  "sha256": "471e77f62ee67df3d633ea7194c4be8062a9683a0a0da9facb253ae3e0c077a1"
+  "version": "0.11.2-rust.1",
+  "notes": "Hiding a game with its \"...\" button no longer closes ExBox. Uninstalling the preview inside another ExBox's folder leaves that ExBox's files alone. Also has the fixes of ExBox 0.11.2.",
+  "zip": "ExBox-Rust-0.11.2-rust.1-portable.zip",
+  "sha256": "e1922e9571a0e2a6837bcbbb614145084d3979521557e8be4e87d2559343d273"
 }
