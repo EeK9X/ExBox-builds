@@ -1,6 +1,6 @@
 {
-  "version": "0.11.2-rust.1",
-  "notes": "Hiding a game with its \"...\" button no longer closes ExBox. Uninstalling the preview inside another ExBox's folder leaves that ExBox's files alone. Also has the fixes of ExBox 0.11.2.",
-  "zip": "ExBox-Rust-0.11.2-rust.1-portable.zip",
-  "sha256": "e1922e9571a0e2a6837bcbbb614145084d3979521557e8be4e87d2559343d273"
+  "version": "0.11.2-rust.2",
+  "notes": "Settings > Uninstall with \"delete everything\" now also removes imported Xbox 360 files that were still in use. Holding down Esc or B no longer goes back page after page and closes ExBox. A boot video copied from a write-protected file can be replaced. Leaving Captures no longer waits for a clip picture.",
+  "zip": "ExBox-Rust-0.11.2-rust.2-portable.zip",
+  "sha256": "030c2fd86b9c8e2340843c0c28a3fbc7b326e97805578d9536b956946eb86b46"
 }
